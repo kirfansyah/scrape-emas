@@ -2,7 +2,7 @@
 FROM python:3.12-slim
 
 # Metadata
-LABEL maintainer="Galung"
+LABEL maintainer="Kiki Irfansyah"
 LABEL description="Scraper harga emas Indonesia (logam-mulia-api)"
 
 # Non-root user untuk keamanan
